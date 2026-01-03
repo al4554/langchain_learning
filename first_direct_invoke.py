@@ -4,6 +4,7 @@ from langchain_groq import ChatGroq
 
 load_dotenv(find_dotenv())
 
+# fast fail if key not found
 if not os.getenv("GROQ_API_KEY"):
     raise ValueError("GROQ_API_KEY not found. Check your .env file.")
 
