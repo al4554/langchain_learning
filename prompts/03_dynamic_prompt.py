@@ -1,4 +1,4 @@
-# 1st representaion type 
+# 3rd representaion type 
 import os
 from dotenv import load_dotenv, find_dotenv
 from langchain_groq import ChatGroq
