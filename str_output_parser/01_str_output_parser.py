@@ -27,3 +27,6 @@ chain = prompt | llm | parser
 text: str = chain.invoke({"topic": "Connection Pooling"})
 print(type(text), "->", text)
 
+# 2. Stream yields plain `str` chunks directly
+for chunk in chain.stream({"topic": "Consistent Hashing"}):
+    print(chunk, end="", flush=True)
