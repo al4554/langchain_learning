@@ -1,0 +1,3 @@
+Database indexing uses B-Trees or Hash maps to speed up read queries.
+However, indexes slow down write operations (INSERT, UPDATE, DELETE)
+because the index structure must be updated alongside the table.
