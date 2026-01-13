@@ -1,6 +1,7 @@
 # When should you use which?
 # - WebBaseLoader: When you want to scrape website content directly from URLs.
 # - UnstructuredHTMLLoader: When you already have HTML files and want more structured extraction.
+# there is also wikipedia data loader and all 
 
 import os
 os.environ["USER_AGENT"] = "LangChainLearningBot/1.0"
