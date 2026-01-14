@@ -76,7 +76,9 @@ rag_chain = (
 )
 
 # 8. Test it with streaming!
-question = "Summarize the main topic covered in this document."
+# question = "Summarize the main topic covered in this document."
+# something not in my document
+question = "tell me about the planet jupiter"
 print(f"Question: {question}\n--- ANSWER ---")
 for chunk in rag_chain.stream(question):
     print(chunk, end="", flush=True)
