@@ -62,6 +62,9 @@ llm = ChatGroq(
 )
 
 # 7. Build the LCEL RAG Chain
+# When you put a dictionary inside an LCEL chain, LangChain automatically converts it into a RunnableParallel.
+# That means both operations receive the same input and execute independently.
+
 rag_chain = (
     {
         "context": retriever | format_docs,
