@@ -51,3 +51,7 @@ response = StrOutputParser().invoke(llm_response)
 
 What is RunnablePassthrough()?
 It simply passes the input forward without modifying it.
+
+
+# know this llm put limit on tokens not characters
+so split on basis of tokens not the characters that is why i have added the splittersWithToken.py also along with splitters.py
