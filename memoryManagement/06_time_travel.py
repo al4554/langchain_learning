@@ -59,3 +59,7 @@ new_reply = agent.invoke(
 print("\n--- FORKED REPLY (New Branch from Message #4) ---")
 print(new_reply["messages"][-1].content)
 print(f"Total messages in this new branch: {len(new_reply['messages'])}")
+
+# To go back to the original timeline, you simply stop passing the old checkpoint_id and pass only the thread_id (or pass the specific checkpoint_id of the original timeline's latest snapshot).
+
+# Because time travel in LangGraph is non-destructive, every snapshot from your original run (including message count 8) is still sitting safely inside checkpoints.db.
