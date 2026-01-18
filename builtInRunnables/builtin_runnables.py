@@ -46,6 +46,13 @@ parallel_chain = RunnableParallel(
     pros=pros_prompt | llm | parser,
     cons=cons_prompt | llm | parser,
 )
+
+# cannot do this 
+# parallel_chain = RunnableParallel(
+#     pros=pros_prompt,
+#     cons=cons_prompt
+# ) | llm | parser
+# cannot directly pass the output to llm as the parallel one gives a dictionary u can pass that to a prompt and make it as one string and then pass it to the llm
 # Tip: Inside a '|' chain, a plain dict {"pros": ..., "cons": ...}
 # is automatically coerced into RunnableParallel!
 
