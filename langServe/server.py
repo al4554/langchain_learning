@@ -5,6 +5,7 @@ from langserve import add_routes
 from langchain_groq import ChatGroq
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
+from fastapi.responses import RedirectResponse
 
 load_dotenv(find_dotenv())
 if not os.getenv("GROQ_API_KEY"):
@@ -40,6 +41,13 @@ add_routes(
     path="/explain",
 )
 
+@app.get("/")
+def redirect_root_to_docs():
+    return RedirectResponse("/docs")
+
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="127.0.0.1", port=8000)
+
+# to check go to http://127.0.0.1:8000/explain/playground/ 
+# as only this endpoint is defned as of now or you can directly run the client.py 
